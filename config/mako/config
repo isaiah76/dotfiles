@@ -1,0 +1,22 @@
+background-color=#000000
+text-color=#ffffff
+border-color=#ffffff
+progress-color=#A9A9A9
+
+border-size=2
+border-radius=0
+
+padding=12
+margin=12
+width=400
+height=150
+
+font=CaskaydiaCove Nerd Font Mono 11
+
+default-timeout=5000
+ignore-timeout=0
+
+max-visible=5
+sort=-time
+
+outer-margin=10

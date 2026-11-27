@@ -1,0 +1,55 @@
+* {
+  background-image: none;
+  transition: none;
+  font-family: "Iosevka", monospace;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+window {
+  background-color: transparent;
+}
+
+button {
+  color: #ffffff;
+  background-color: rgba(0, 0, 0, 0.6); /* 50% transparent black */
+  border: 1px solid #333333;
+  border-radius: 0px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 22%;
+  margin: 8px;
+}
+
+button:focus,
+button:active,
+button:hover {
+  background-color: rgba(26, 26, 26, 0.7); /* 60% transparent dark grey */
+  border-color: #ffffff;
+  outline-style: none;
+}
+
+#lock {
+  background-image: image(url("/home/isaiah/.config/wlogout/icons/lock.png"));
+}
+#hibernate {
+  background-image: image(
+    url("/home/isaiah/.config/wlogout/icons/hibernate.png")
+  );
+}
+#logout {
+  background-image: image(url("/home/isaiah/.config/wlogout/icons/logout.png"));
+}
+#shutdown {
+  background-image: image(
+    url("/home/isaiah/.config/wlogout/icons/shutdown.png")
+  );
+}
+#suspend {
+  background-image: image(
+    url("/home/isaiah/.config/wlogout/icons/suspend.png")
+  );
+}
+#reboot {
+  background-image: image(url("/home/isaiah/.config/wlogout/icons/reboot.png"));
+}
