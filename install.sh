@@ -7,7 +7,7 @@ usage() {
   cat <<EOF
 Usage: $(basename "$0") [-n|--dry-run] [-h|--help]
 
-Symlink config/* directories into \${XDG_CONFIG_HOME:-\$HOME/.config}.
+Symlink config/* entries into \${XDG_CONFIG_HOME:-\$HOME/.config}.
 Existing non-matching configs are backed up before linking.
 EOF
 }
@@ -47,7 +47,7 @@ elif [ ! -d "$CONFIG_DIR" ]; then
 fi
 
 for src in "$DOTFILES_DIR/config"/*; do
-  [ -d "$src" ] || continue
+  [ -e "$src" ] || continue
 
   name="$(basename "$src")"
   dest="$CONFIG_DIR/$name"

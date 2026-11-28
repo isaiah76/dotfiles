@@ -1,0 +1,13 @@
+[Colors:View]
+BackgroundAlternate=#111111
+BackgroundNormal=#000000
+
+[Icons]
+Theme=Papirus-Dark
+
+[KDE]
+ShowDeleteCommand=false
+
+[PreviewSettings]
+EnableRemoteFolderThumbnail=false
+MaximumRemoteSize=0

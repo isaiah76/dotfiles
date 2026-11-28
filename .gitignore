@@ -6,3 +6,4 @@
 *.log
 .env
 __pycache__/
+config/gtk-3.0/bookmarks
